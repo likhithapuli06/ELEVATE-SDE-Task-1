@@ -100,12 +100,6 @@ Use the following credentials to access `/admin/login`:
 
 ## Screenshots
 
-Create a `screenshots/` folder in the project root and save PNG/JPG captures of each screen using the filenames below so they render automatically in this README:
-
-```bash
-mkdir screenshots
-```
-
 1. **Home Page**  
    ![Home Page](screenshots/01-home-page.png)
 
