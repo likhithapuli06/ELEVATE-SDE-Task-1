@@ -65,7 +65,7 @@ CredVault/
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/<your-username>/ELEVATE-SDE-Task-2.git
+   git clone https://github.com/likhithapuli06/ELEVATE-SDE-Task-2.git
    cd ELEVATE-SDE-Task-2
    ```
 
@@ -101,25 +101,25 @@ Use the following credentials to access `/admin/login`:
 ## Screenshots
 
 1. **Home Page**  
-   ![Home Page](screenshots/01-home-page.png)
+   ![Home Page](screenshots/home.png)
 
 2. **Request Certificate**  
-   ![Request Certificate](screenshots/02-request-certificate.png)
+   ![Request Certificate](screenshots/request.png)
 
 3. **Track Application**  
-   ![Track Application](screenshots/03-track-application.png)
+   ![Track Application](screenshots/track.png)
 
 4. **Verify Certificate**  
-   ![Verify Certificate](screenshots/04-verify-certificate.png)
+   ![Verify Certificate](screenshots/verify.png)
 
 5. **Admin Login**  
-   ![Admin Login](screenshots/05-admin-login.png)
+   ![Admin Login](screenshots/admin.png)
 
 6. **Applications Dashboard**  
-   ![Applications Dashboard](screenshots/06-applications-dashboard.png)
+   ![Applications Dashboard](screenshots/applications.png)
 
 7. **Certificates Dashboard**  
-   ![Certificates Dashboard](screenshots/07-certificates-dashboard.png)
+   ![Certificates Dashboard](screenshots/certificates.png)
 
 ---
 
