@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <defs>
+    <linearGradient id="cv-grad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="8" fill="#0b1426" />
+  <path
+    d="M16 5L7 9v6.5c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V9l-9-4z"
+    stroke="url(#cv-grad)"
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M12.5 16.2l2.3 2.3 4.8-4.8"
+    stroke="#22d3ee"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

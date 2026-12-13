@@ -1,0 +1,6 @@
+{
+  "name": "CredVault",
+  "description": "The definitive platform for secure certificate issuance and verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
